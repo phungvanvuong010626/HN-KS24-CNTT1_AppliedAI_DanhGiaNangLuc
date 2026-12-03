@@ -3,7 +3,7 @@
 Họ tên: Phùng Văn Vượng
 Mã sinh viên: 100832
 Lớp: CNTT1
-Repository: 
+Repository: https://github.com/phungvanvuong010626/HN-KS24-CNTT1_AppliedAI_DanhGiaNangLuc
 Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot): Gemini (Antigravity)
 
 ## 1. Nhật ký dùng AI (Mục 4.4 – tối thiểu 5 dòng, mỗi dòng đủ 4 cột)
